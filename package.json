@@ -1,0 +1,9 @@
+{
+  "name": "live-translator-backend",
+  "version": "0.0.1",
+  "main": "index.js",
+  "type": "module",
+  "dependencies": {
+    "openai": "4.52.0"
+  }
+}
